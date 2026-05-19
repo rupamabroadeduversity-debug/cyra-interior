@@ -27,10 +27,10 @@ const Navbar = () => {
             </div>
             <div className="leading-tight">
               <span className="font-heading font-extrabold text-xl tracking-tight block text-stone-900">
-                BS DECOR
+                CYRA INTERIO
               </span>
               <span className="text-[10px] text-amber-600 font-bold uppercase tracking-widest block">
-                Interiors · Since 2003
+                Interiors · Since 2016
               </span>
             </div>
           </div>

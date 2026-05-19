@@ -16,7 +16,7 @@ const Testimonials = () => {
             Trusted by Kolkata Families
           </h3>
           <p className="text-stone-600 leading-relaxed font-sans max-w-xl mx-auto">
-            Read the direct feedback from homeowners and commercial property clients in Baguihati, VIP Road, and Newtown.
+            Read the direct feedback from homeowners and commercial property clients in Newtown, Rajarhat, and Salt Lake.
           </p>
         </div>
 

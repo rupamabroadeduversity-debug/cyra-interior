@@ -70,8 +70,8 @@ export const services = [
 
 export const features = [
   {
-    title: '20+ Years of Legacy',
-    description: 'Serving Kolkata families and commercial businesses since 2003 with consistent quality and impeccable execution.',
+    title: '10+ Years of Legacy',
+    description: 'Serving Kolkata families and commercial businesses since 2016 with consistent quality and impeccable execution.',
     icon: Award,
   },
   {
@@ -92,7 +92,7 @@ export const portfolio = [
     title: 'Modern Living Room',
     category: 'Living Room',
     image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
-    desc: 'L-shaped custom sofa, premium louvers, and hidden LED profile lighting in Baguihati.',
+    desc: 'L-shaped custom sofa, premium louvers, and hidden LED profile lighting in Newtown.',
   },
   {
     id: 2,
@@ -158,34 +158,34 @@ export const testimonials = [
   {
     id: 1,
     name: 'Anirban Sen',
-    role: 'Homeowner, Baguihati',
-    content: 'We hired BS Decor for our 3BHK flat. Bidhan Sutradhar and his team handled everything — plumbing, electrical work, modular wardrobes, and kitchen. Absolutely transparent, no hidden costs, and they delivered exactly on time.',
+    role: 'Homeowner, Newtown',
+    content: 'We hired Cyra Interio for our 3BHK flat. Siddharth Chakraborty and his team handled everything — plumbing, electrical work, modular wardrobes, and kitchen. Absolutely transparent, no hidden costs, and they delivered exactly on time.',
     rating: 5,
   },
   {
     id: 2,
     name: 'Dr. Sharmila Banerjee',
-    role: 'Clinic Owner, VIP Road',
-    content: 'BS Decor renovated our medical clinic. They designed an ergonomic reception and optimized the cabin space. Since they have been operating in Kolkata since 2003, their local vendor network and execution quality are unmatched.',
+    role: 'Clinic Owner, Salt Lake',
+    content: 'Cyra Interio renovated our medical clinic. They designed an ergonomic reception and optimized the cabin space. Since they have been operating in Kolkata since 2016, their local vendor network and execution quality are unmatched.',
     rating: 5,
   },
   {
     id: 3,
     name: 'Rajesh & Swati Das',
     role: 'Modular Kitchen Client, Newtown',
-    content: 'The acrylic modular kitchen they installed is spectacular. Swati loves the soft-closing cabinets and the corner carousel units. Bidhan da guided us personally on choosing high-quality waterproof BWR plywood. Highly recommended!',
+    content: 'The acrylic modular kitchen they installed is spectacular. Swati loves the soft-closing cabinets and the corner carousel units. Siddharth da guided us personally on choosing high-quality waterproof BWR plywood. Highly recommended!',
     rating: 5,
   },
 ];
 
 export const faqs = [
   {
-    question: 'Where is the BS Decor Interiors office based?',
-    answer: 'Our main operations are centered in Baguihati, Kolkata. We handle premium residential and commercial projects across Kolkata, Salt Lake, Newtown, VIP Road, and adjacent areas in West Bengal.',
+    question: 'Where is the Cyra Interio office based?',
+    answer: 'Our main operations are centered in Newtown, Kolkata. We handle premium residential and commercial projects across Newtown, Rajarhat, Salt Lake, and adjacent areas in West Bengal.',
   },
   {
-    question: 'How long has BS Decor Interiors been in business?',
-    answer: 'We have been delivering professional interior design and construction services in Kolkata since 2003. Our long tenure is built on transparent pricing, premium materials, and direct client trust.',
+    question: 'How long has Cyra Interio been in business?',
+    answer: 'We have been delivering professional interior design and construction services in Kolkata since 2016. Our tenure is built on transparent pricing, premium materials, and direct client trust.',
   },
   {
     question: 'Do you charge for the initial site visit and design consultation?',
@@ -206,13 +206,15 @@ export const faqs = [
 ];
 
 export const businessDetails = {
-  name: 'BS Decor Interiors',
-  founder: 'Bidhan Sutradhar',
-  tagline: 'Premium Residential & Commercial Interiors',
-  address: 'Baguihati, VIP Road',
+  name: 'Cyra Interio',
+  founder: 'Siddharth Chakraborty',
+  role: 'Founder',
+  tagline: 'Premium Residential & Commercial Interior Design',
+  address: 'Newtown',
   city: 'Kolkata, West Bengal',
-  phone: '+91 98302 96991',
-  whatsapp: '919830296991',
-  email: 'info@www.bsdecor.in',
-  hours: 'Mon – Sat: 10:30 AM – 8:00 PM',
+  phone: '+91 974 889 0699',
+  whatsapp: '919748890699',
+  email: 'cyrainterio@gmail.com',
+  hours: 'Mon – Sat: 10:00 AM – 7:30 PM',
+  established: 2016,
 };

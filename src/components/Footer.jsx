@@ -15,11 +15,11 @@ const Footer = () => {
                 <Sparkles size={20} />
               </div>
               <span className="font-heading font-extrabold text-2xl text-white tracking-tight">
-                BS DECOR <span className="text-amber-500">INTERIORS</span>
+                CYRA <span className="text-amber-500">INTERIO</span>
               </span>
             </div>
             <p className="text-stone-400 mb-6 max-w-sm text-sm leading-relaxed">
-              Delivering premium turnkey residential flats, ergonomic corporate offices, modular kitchens, and custom Corian Mandir solutions across Kolkata since 2003.
+              Delivering premium turnkey residential flats, ergonomic corporate offices, modular kitchens, and custom space execution across Kolkata since 2016.
             </p>
             
             {/* WhatsApp Contact Link */}
@@ -72,7 +72,7 @@ const Footer = () => {
 
         {/* Footer Bottom Bar */}
         <div className="flex flex-col md:flex-row justify-between items-center text-xs text-stone-500 gap-4">
-          <p>&copy; {new Date().getFullYear()} BS Decor Interiors. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Cyra Interio. All rights reserved.</p>
           <div className="flex items-center gap-1.5">
             <span>Concept Mockup by</span>
             <span className="font-bold text-stone-300">Pantechsoft</span>
@@ -80,7 +80,7 @@ const Footer = () => {
         </div>
         
         <div className="mt-6 text-center text-[10px] text-stone-600 max-w-2xl mx-auto">
-          Disclaimer: This is a premium design concept mockup built for BS Decor Interiors to demonstrate modern digital layout opportunities. All branding represents the client brief.
+          Disclaimer: This is a premium design concept mockup built for Cyra Interio to demonstrate modern digital layout opportunities. All branding represents the client brief.
         </div>
         
       </div>
